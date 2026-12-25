@@ -107,7 +107,7 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
 </p>
 
 <p align="center">
-  <img src="COLE_AQUI_GIF_VERTICAL" alt="Preview do Vinil vertical" width="280">
+  <img src="https://uploader.nazuna.com.br/uploads/templates-api/e31b08a64bdcf7d3409b.gif" alt="Preview do Vinil vertical" width="280">
 </p>
 
 ---
