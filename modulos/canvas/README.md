@@ -88,7 +88,6 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
   <img src="https://raw.githubusercontent.com/DevTokyoVx/vexapi-documentacao/main/modulos/canvas/previews/welcome-card.gif" alt="Preview animado do Welcome Card" width="400">
 </p>
 ---
-
 ### 📌 /api/canvas/vinil
 
 | Parâmetro | Tipo | Obrigatório | Descrição |
@@ -100,6 +99,16 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
 | timestamp | string | ⚪ | Duração total (padrão: 3:42) |
 | seconds | string | ⚪ | Tempo atual (padrão: 0:00) |
 | formato | string | ⚪ | horizontal (padrão) ou vertical |
+
+### 🖼️ Preview
+
+<p align="center">
+  <img src="https://uploader.nazuna.com.br/uploads/templates-api/71fff4ba3077fee1d2bc.gif" alt="Preview do Vinil horizontal" width="400">
+</p>
+
+<p align="center">
+  <img src="COLE_AQUI_GIF_VERTICAL" alt="Preview do Vinil vertical" width="280">
+</p>
 
 ---
 
@@ -113,6 +122,12 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
 | autor | string | ⚪ | Nome do artista |
 | timestamp | string | ⚪ | Duração total (padrão: 3:42) |
 | seconds | string | ⚪ | Tempo atual (padrão: 0:00) |
+
+### 🖼️ Preview
+
+<p align="center">
+  <img src="https://uploader.nazuna.com.br/uploads/templates-api/4e1a7738f21259b4295d.png" alt="Preview do Play Básico" width="400">
+</p>
 
 ---
 
