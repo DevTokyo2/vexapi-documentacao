@@ -11,6 +11,8 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
 | **Welcome** | `/api/canvas/welcome` | Gera um cartão de boas-vindas completo com banner e perfil. |
 | **Welcome2** | `/api/canvas/welcome2` | Versão estilizada de boas-vindas com efeitos visuais. |
 | **Welcome GIF** | `/api/canvas/welcomegif` | Gera um GIF animado de boas-vindas. |
+| **Play Vinil GIF** | `/api/canvas/vinil` | Gera um GIF de player com disco de vinil, na horizontal ou vertical. |
+| **Play Básico** | `/api/canvas/playbasico` | Gera uma imagem PNG de um player de música moderno. |
 | **Brat** | `/api/canvas/brat` | Gera imagem estilo "Brat". |
 | **Brat Video** | `/api/canvas/bratvideo` | Gera GIF animado estilo Brat. |
 | **Discord Profile** | `/api/canvas/discordprofile` | Gera cartão de perfil estilo Discord. |
@@ -85,6 +87,33 @@ O módulo **Canvas** da Vex API permite a geração dinâmica de imagens, cartõ
 <p align="center">
   <img src="https://raw.githubusercontent.com/DevTokyoVx/vexapi-documentacao/main/modulos/canvas/previews/welcome-card.gif" alt="Preview animado do Welcome Card" width="400">
 </p>
+---
+
+### 📌 /api/canvas/vinil
+
+| Parâmetro | Tipo | Obrigatório | Descrição |
+| :--- | :--- | :---: | :--- |
+| apikey | string | 🟢 | Chave de acesso |
+| query | string | 🟢 | Nome da música |
+| capa | string | ⚪ | URL da capa |
+| autor | string | ⚪ | Nome do artista |
+| timestamp | string | ⚪ | Duração total (padrão: 3:42) |
+| seconds | string | ⚪ | Tempo atual (padrão: 0:00) |
+| formato | string | ⚪ | horizontal (padrão) ou vertical |
+
+---
+
+### 📌 /api/canvas/playbasico
+
+| Parâmetro | Tipo | Obrigatório | Descrição |
+| :--- | :--- | :---: | :--- |
+| apikey | string | 🟢 | Chave de acesso |
+| query | string | 🟢 | Nome da música |
+| capa | string | ⚪ | URL da capa |
+| autor | string | ⚪ | Nome do artista |
+| timestamp | string | ⚪ | Duração total (padrão: 3:42) |
+| seconds | string | ⚪ | Tempo atual (padrão: 0:00) |
+
 ---
 
 ### 📌 /api/canvas/brat
@@ -216,7 +245,9 @@ Cada endpoint possui um script pronto para uso:
 
 - [welcome.js](./welcome.js)  
 - [welcome2.js](./welcome2.js)  
-- [welcomegif.js](./welcomegif.js)  
+- [welcomegif.js](./welcomegif.js) 
+- [vinil.js](./plays/vinil.js) 
+- [playbasico.js](./plays/basico.js)
 - [brat.js](./brat.js)  
 - [bratvideo.js](./bratvideo.js)  
 - [discordprofile.js](./discordprofile.js)  
